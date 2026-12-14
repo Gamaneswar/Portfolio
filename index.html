@@ -1,138 +1,184 @@
 <!DOCTYPE html>
-<html lang = "en">
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio</title>
-    <link rel="stylesheet" href="stylesheet.css">
-    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
-    <script src="https://unpkg.com/typed.js@2.0.15/dist/typed.umd.js"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#081b29">
+  <meta name="description" content="Beegala Gamaneswar — Aspiring Java Developer and Computer Science student.">
+  <title>Beegala Gamaneswar | Portfolio</title>
+  <link rel="stylesheet" href="stylesheet.css">
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+  <script src="https://unpkg.com/typed.js@2.0.15/dist/typed.umd.js" defer></script>
+  <script src="main.js" defer></script>
 </head>
 <body>
-       <header class="header">
-        <a href="#" class="logo">Portfolio</a>
+  <header class="header">
+    <a href="#home" class="logo">G<span>.</span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false"><i class="bx bx-menu"></i></button>
+    <nav class="navbar" aria-label="Main navigation">
+      <a href="#home" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
 
-         <nav class="navbar">
-           <a href="#home" style="--i:1"class="active" >Home</a>
-           <a href="#about" style="--i:2">About</a>
-           <a href="#education" style="--i:3">Education</a>
-           <a href="#skills" style="--i:4">Skill</a>
-           <a href="#contact" style="--i:5">Contact</a>
-         </nav>
-       </header> 
-      <section  class="home" id="home">
-        <div class="home-content">
-           <h3>Hi, It's Me</h3> 
-           <h1>Beegala Gamaneswar</h1>
-           <h3>And I'm a <span class="text"></span></h3>
-           <p> I'm a  Aspiring Java Developer.
-              <br> Strong in Core Java & OOPs, DSA enthusiast, Student at Mohan Babu University.  </p>
-              <div class ="home-sci">
-               <a href="https://www.linkedin.com/in/beegala-gamaneswar-8979b6349/" target="_blank"><i class='bx bxl-linkedin'></i></a>
-               <a href="https://github.com/Gamaneswar" target="_blank"><i class='bx bxl-github'></i></a>
-               <a href="https://www.instagram.com/gamaneswar07/?hl=en" target="_blank"><i class='bx bxl-instagram' ></i></a>
-              </div>
-              <a href="#" class="btn-box">More About Me</a>
-            </div>
-            <div class="home-image">
-           <img src="raju.jpeg" alt="Gamaneswar">
-         </div>
-        <span class="home-imgHover"></span>
-      </section>
-       <section class="about" id="about">
-        <div class="about-img">
-            <img src="Gamu.jpeg" alt="">
+  <main>
+    <section class="home section" id="home">
+      <div class="home-content">
+        <p class="eyebrow">HELLO, WORLD! I'M</p>
+        <h1>Beegala <span>Gamaneswar</span></h1>
+        <h2>Aspiring <span class="text">Java Developer</span></h2>
+        <p class="hero-description">Computer Science student passionate about Java development, problem-solving and building useful web experiences.</p>
+        <div class="social-links">
+          <a href="https://www.linkedin.com/in/beegala-gamaneswar-8979b6349/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="bx bxl-linkedin"></i></a>
+          <a href="https://github.com/Gamaneswar" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="bx bxl-github"></i></a>
+          <a href="https://leetcode.com/u/Gamaneswar/" target="_blank" rel="noopener noreferrer" aria-label="LeetCode"><i class="bx bx-code-alt"></i></a>
         </div>
-        <div class="about-text">
-            <h2>About<span> Me</span></h2>
-             <h4>Aspiring Java Developer</h4>
-             <p>I am a Computer Science Engineering student at Mohan Babu University with a strong passion for software development and problem-solving.
-                 I have a solid foundation in Core Java, Object-Oriented Programming, SQL, HTML, and CSS.
-                 I regularly practice Data Structures and Algorithms to strengthen my coding and analytical skills.
-                 I enjoy building projects, learning new technologies, and continuously improving my technical knowledge.
-                 My goal is to become a skilled Full Stack Java Developer and contribute to innovative software solutions.</p>
-              <a href="#" class="btn-box">More About Me</a> 
+        <div class="hero-actions">
+          <a href="#projects" class="btn">Explore Projects <i class="bx bx-right-arrow-alt"></i></a>
+          <a href="#contact" class="btn btn-outline">Contact Me</a>
         </div>
+      </div>
+      <div class="home-image">
+        <img src="raju.jpeg" alt="Portrait of Beegala Gamaneswar">
+        <span class="image-glow"></span>
+      </div>
+    </section>
 
-      </section>
-      <section class="education" id="education">
-        <h2 class="sub-title">My <span>Education</span></h2>
-     <div class="education-card">
-    <h3>B.Tech - Computer Science Engineering</h3>
-    <h4>Mohan Babu University</h4>
-    <p>2023 - 2027</p>
-    <p>CGPA: 8/ 10 (80%)</p>
-    <p>Currently pursuing Bachelor's degree in Computer Science Engineering with focus on Java, DSA, Web Development and Database Management.</p>
-</div>
-
-<div class="education-card">
-    <h3>Intermediate (MPC)</h3>
-    <h4>Sri Chaitanya Junior College Madanapalli</h4>
-    <p>2021 - 2023</p>
-    <p>Percentage: 73.8%</p>
-    <p>Completed Intermediate education with Mathematics, Physics and Chemistry.</p>
-</div>
-
-<div class="education-card">
-    <h3>SSC</h3>
-    <h4>ZP High School Nijampeta</h4>
-    <p>2020 - 2021</p>
-    <p>Percentage: 88%</p>
-    <p>Completed Secondary School Education.</p>
-</div>
-      <section class="skills" id="skills">
-    <h1 class="sub-title">My <span>Skills</span></h1>
-
-    <div class="skills-container">
-        <div class="skill">
-            <h3>Java</h3>
+    <section class="about section" id="about">
+      <div class="section-heading">
+        <p class="eyebrow">GET TO KNOW ME</p>
+        <h2>About <span>Me</span></h2>
+      </div>
+      <div class="about-content">
+        <div class="about-photo"><img src="Gamu.jpeg" alt="Beegala Gamaneswar"></div>
+        <div class="about-copy">
+          <h3>Aspiring Java Developer</h3>
+          <p>I am a Computer Science and Engineering student at Mohan Babu University. I enjoy solving problems, practising Data Structures and Algorithms, and developing projects that strengthen my programming skills.</p>
+          <p>My technical interests include Core Java, Object-Oriented Programming, SQL and web development. I am continuously learning and working towards becoming a skilled Full Stack Java Developer.</p>
+          <div class="quick-facts">
+            <div><strong>2023–2027</strong><span>B.Tech CSE</span></div>
+            <div><strong>7.86 / 10</strong><span>Current CGPA</span></div>
+            <div><strong>Java</strong><span>Primary focus</span></div>
+          </div>
         </div>
+      </div>
+    </section>
 
-        <div class="skill">
-            <h3>SQL</h3>
-        </div>
+    <section class="education section" id="education">
+      <div class="section-heading">
+        <p class="eyebrow">MY ACADEMIC JOURNEY</p>
+        <h2>My <span>Education</span></h2>
+      </div>
+      <div class="timeline">
+        <article class="timeline-card">
+          <span class="timeline-date">2023 – 2027</span>
+          <h3>B.Tech — Computer Science and Engineering</h3>
+          <h4>Mohan Babu University</h4>
+          <p class="result">CGPA: 7.86 / 10</p>
+        </article>
+        <article class="timeline-card">
+          <span class="timeline-date">2021 – 2023</span>
+          <h3>Intermediate — MPC</h3>
+          <h4>Sri Chaitanya Junior College, Madanapalle</h4>
+          <p class="result">738 / 1000 · 73.8%</p>
+        </article>
+        <article class="timeline-card">
+          <span class="timeline-date">2020 – 2021</span>
+          <h3>SSC</h3>
+          <h4>ZPHS Najampeta</h4>
+          <p class="result">88%</p>
+        </article>
+      </div>
+    </section>
 
-        <div class="skill">
-            <h3>HTML</h3>
-        </div>
+    <section class="skills section" id="skills">
+      <div class="section-heading">
+        <p class="eyebrow">WHAT I WORK WITH</p>
+        <h2>Technical <span>Skills</span></h2>
+      </div>
+      <div class="skills-grid">
+        <article class="skill-card"><i class="bx bx-code-curly"></i><h3>Core Java</h3><p>OOP concepts, classes, objects and exception handling</p></article>
+        <article class="skill-card"><i class="bx bx-data"></i><h3>SQL & MySQL</h3><p>Queries, joins, subqueries and database fundamentals</p></article>
+        <article class="skill-card"><i class="bx bxl-html5"></i><h3>HTML5</h3><p>Semantic and structured web pages</p></article>
+        <article class="skill-card"><i class="bx bxl-css3"></i><h3>CSS3</h3><p>Responsive layouts and modern styling</p></article>
+        <article class="skill-card"><i class="bx bxl-javascript"></i><h3>JavaScript</h3><p>Interactive web interfaces and DOM basics</p></article>
+        <article class="skill-card"><i class="bx bx-brain"></i><h3>DSA</h3><p>Problem-solving and algorithm practice</p></article>
+      </div>
+    </section>
 
-        <div class="skill">
-            <h3>CSS</h3>
-        </div>
+    <section class="projects section" id="projects">
+      <div class="section-heading">
+        <p class="eyebrow">SOME THINGS I'VE BUILT</p>
+        <h2>Featured <span>Projects</span></h2>
+        <p class="section-intro">A selection of my Java and web development work.</p>
+      </div>
+      <div class="projects-grid">
+        <article class="project-card">
+          <div class="project-icon"><i class="bx bx-grid-alt"></i></div>
+          <span class="project-type">JAVA · CONSOLE APPLICATION</span>
+          <h3>Tic-Tac-Toe Game</h3>
+          <p>A console-based Java game featuring human-versus-computer play, random AI moves, win and draw detection, and input validation.</p>
+          <div class="tags"><span>Java</span><span>OOP</span><span>Exception Handling</span></div>
+          <a class="project-link" href="https://github.com/Gamaneswar/Java-Tic-Tac-Toe" target="_blank" rel="noopener noreferrer">View on GitHub <i class="bx bx-right-arrow-alt"></i></a>
+        </article>
+        <article class="project-card">
+          <div class="project-icon"><i class="bx bx-cricket-ball"></i></div>
+          <span class="project-type">WEB DEVELOPMENT · INTERNSHIP TASK</span>
+          <h3>Cricket World</h3>
+          <p>A responsive cricket landing page with an interactive navigation bar, cricket content, legendary players and tournament information.</p>
+          <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          <div class="project-actions">
+            <a class="project-link" href="https://gamaneswar.github.io/Cricket-world/" target="_blank" rel="noopener noreferrer">Live Demo <i class="bx bx-link-external"></i></a>
+            <a class="project-link secondary-link" href="https://github.com/Gamaneswar/Cricket-world" target="_blank" rel="noopener noreferrer">GitHub <i class="bx bx-right-arrow-alt"></i></a>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-icon"><i class="bx bx-heart"></i></div>
+          <span class="project-type">WEB DEVELOPMENT</span>
+          <h3>Food Donation App</h3>
+          <p>A web project focused on connecting food donation efforts with people who can benefit from available food.</p>
+          <div class="tags"><span>Web Development</span><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          <div class="project-actions">
+            <a class="project-link" href="https://gamaneswar.github.io/food-donation-app/" target="_blank" rel="noopener noreferrer">Live Demo <i class="bx bx-link-external"></i></a>
+            <a class="project-link secondary-link" href="https://github.com/Gamaneswar/food-donation-app" target="_blank" rel="noopener noreferrer">GitHub <i class="bx bx-right-arrow-alt"></i></a>
+          </div>
+        </article>
+      </div>
+      <div class="center-action"><a class="btn btn-outline" href="https://github.com/Gamaneswar?tab=repositories" target="_blank" rel="noopener noreferrer">See All Repositories</a></div>
+    </section>
 
-        <div class="skill">
-            <h3>JavaScript</h3>
-        </div>
+    <section class="certifications section" id="certifications">
+      <div class="section-heading">
+        <p class="eyebrow">LEARNING & GROWTH</p>
+        <h2>Certifications <span>& Training</span></h2>
+      </div>
+      <article class="cert-card">
+        <div class="cert-icon"><i class="bx bx-certification"></i></div>
+        <div><h3>Wipro TalentNext — Java Full Stack</h3><p>Professional learning and training in Java Full Stack development.</p></div>
+      </article>
+      <p class="cert-note">Add your certificate PDF to the repository and link it here when you are ready.</p>
+    </section>
 
-        <div class="skill">
-            <h3>DSA</h3>
-        </div>
-    </div>
-</section>
-      <section class="contact" id="contact">
-    <h2 class="sub-title">Contact <span>Me</span></h2>
-    <div class="contact-container">
-        <div class="contact-info">
-            <h3>Let's Work Together</h3>
-            <p>
-                I'm an aspiring Java Developer passionate about building
-                software solutions and learning new technologies.
-                Feel free to connect with me.
-            </p>
-            <p><i class='bx bx-envelope'></i> gamaneswargamaneswar@gmail.com</p>
-            <p><i class='bx bx-phone'></i> +91 9346216933</p>
-        </div>
-        <div class="contact-icons">
-            <a href="https://www.linkedin.com/in/beegala-gamaneswar-8979b6349/" target="_blank"><i class='bx bxl-linkedin'></i></a>
-            <a href="https://github.com/Gamaneswar" target="_blank"><i class='bx bxl-github'></i></a>
-            <a href="https://www.instagram.com/gamaneswar07/?hl=en" target="_blank"><i class='bx bxl-instagram'></i></a>
-        </div>
-    </div>
-</section>
-
-
-
-      <script src="main.js"></script>
+    <section class="contact section" id="contact">
+      <div class="section-heading">
+        <p class="eyebrow">HAVE AN OPPORTUNITY?</p>
+        <h2>Let's <span>Connect</span></h2>
+      </div>
+      <p class="contact-lead">I’m open to connecting, learning and exploring opportunities in software development.</p>
+      <a class="email-link" href="mailto:gamaneswargamaneswar@gmail.com"><i class="bx bx-envelope"></i> gamaneswargamaneswar@gmail.com</a>
+      <div class="social-links contact-socials">
+        <a href="https://www.linkedin.com/in/beegala-gamaneswar-8979b6349/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="bx bxl-linkedin"></i></a>
+        <a href="https://github.com/Gamaneswar" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="bx bxl-github"></i></a>
+        <a href="https://leetcode.com/u/Gamaneswar/" target="_blank" rel="noopener noreferrer" aria-label="LeetCode"><i class="bx bx-code-alt"></i></a>
+        <a href="https://www.instagram.com/gamaneswar07/?hl=en" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="bx bxl-instagram"></i></a>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><p>Designed & built by <span>Beegala Gamaneswar</span> · <span id="year"></span></p><a href="#home" aria-label="Back to top"><i class="bx bx-up-arrow-alt"></i></a></footer>
 </body>
 </html>
